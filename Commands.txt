@@ -1,0 +1,27 @@
+Kafka Quick Commands
+
+1. Start ZooKeeper
+	macOS/Linux:
+	kafka-server-start zookeeper.properties
+
+	Windows:
+	.\bin\windows\zookeeper-server-start.bat .\config\zookeeper.properties
+
+2. Start Kafka Broker
+	macOS/Linux:
+	kafka-server-start server.properties
+
+	Windows:
+	.\bin\windows\kafka-server-start.bat .\config\server.properties
+
+3. List Topics
+	macOS/Linux:
+	kafka-topics --list --bootstrap-server localhost:9092
+
+	Windows:
+	.\bin\windows\kafka-topics.bat --list --bootstrap-server localhost:9092
+
+4. Create Topic (if missing)
+	kafka-topics --create --topic hashtags_analysis --bootstrap-server localhost:9092 --partitions 1 --replication-factor 1
+
+
